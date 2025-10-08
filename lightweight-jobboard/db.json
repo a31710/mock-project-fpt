@@ -1,0 +1,384 @@
+{
+  "jobs": [
+    {
+      "company": "Soft Inc 2",
+      "title": "Backend Developer",
+      "description": "Build APIs with Node.js",
+      "location": "TP.HCM",
+      "type": "Full-time",
+      "level": "Mid",
+      "salary": {
+        "min": 1000,
+        "max": 1500,
+        "currency": "USD"
+      },
+      "applications_count": 20,
+      "visibility": false,
+      "company_logo": "https://nodejs.org/static/images/logo.svg",
+      "id": "2"
+    },
+    {
+      "company": "Creative Studio",
+      "title": "UI/UX Designer",
+      "description": "Design intuitive user interfaces",
+      "location": "Đà Nẵng",
+      "type": "Remote",
+      "level": "Senior",
+      "salary": {
+        "min": 1200,
+        "max": 1800,
+        "currency": "USD"
+      },
+      "applications_count": 8,
+      "visibility": true,
+      "company_logo": "https://cdn-icons-png.flaticon.com/512/5968/5968705.png",
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "title": "DevOps Engineer",
+      "company": "CloudWorks",
+      "company_logo": "https://cdn-icons-png.flaticon.com/512/873/873120.png",
+      "description": "Manage CI/CD pipelines",
+      "requirements": [
+        "AWS",
+        "Docker",
+        "Kubernetes"
+      ],
+      "benefits": [
+        "Onsite gym",
+        "Cloud certifications"
+      ],
+      "location": "Hà Nội",
+      "type": "Full-time",
+      "level": "Mid",
+      "salary": {
+        "min": 1500,
+        "max": 2000,
+        "currency": "USD"
+      },
+      "skills": [
+        "AWS",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "applications_count": 15,
+      "visibility": true,
+      "active": true,
+      "deadline": "2025-12-05",
+      "created_at": "2025-09-15",
+      "updated_at": "2025-09-21"
+    },
+    {
+      "id": "5",
+      "title": "QA Engineer",
+      "company": "TestLab",
+      "company_logo": "https://cdn-icons-png.flaticon.com/512/5968/5968292.png",
+      "description": "Ensure software quality",
+      "requirements": [
+        "Selenium",
+        "Cypress",
+        "Automation"
+      ],
+      "benefits": [
+        "Remote work",
+        "Healthcare"
+      ],
+      "location": "TP.HCM",
+      "type": "Full-time",
+      "level": "Junior",
+      "salary": {
+        "min": 700,
+        "max": 1000,
+        "currency": "USD"
+      },
+      "skills": [
+        "Testing",
+        "Selenium",
+        "Cypress"
+      ],
+      "applications_count": 5,
+      "visibility": true,
+      "active": true,
+      "deadline": "2025-11-25",
+      "created_at": "2025-09-16",
+      "updated_at": "2025-09-21"
+    },
+    {
+      "id": "6",
+      "title": "Mobile Developer",
+      "company": "Appify",
+      "company_logo": "https://cdn-icons-png.flaticon.com/512/888/888859.png",
+      "description": "Develop mobile apps",
+      "requirements": [
+        "Flutter",
+        "React Native"
+      ],
+      "benefits": [
+        "Annual bonus",
+        "Training budget"
+      ],
+      "location": "Đà Nẵng",
+      "type": "Full-time",
+      "level": "Senior",
+      "salary": {
+        "min": 1300,
+        "max": 2000,
+        "currency": "USD"
+      },
+      "skills": [
+        "Flutter",
+        "React Native",
+        "iOS",
+        "Android"
+      ],
+      "applications_count": 18,
+      "visibility": true,
+      "active": true,
+      "deadline": "2025-11-28",
+      "created_at": "2025-09-17",
+      "updated_at": "2025-09-21"
+    },
+    {
+      "id": "7",
+      "title": "Project Manager",
+      "company": "PMO Solutions",
+      "company_logo": "https://cdn-icons-png.flaticon.com/512/5968/5968559.png",
+      "description": "Manage software projects",
+      "requirements": [
+        "Agile",
+        "Scrum",
+        "Leadership"
+      ],
+      "benefits": [
+        "Leadership training",
+        "Annual trip"
+      ],
+      "location": "Hà Nội",
+      "type": "Full-time",
+      "level": "Mid-Senior",
+      "salary": {
+        "min": 2000,
+        "max": 3000,
+        "currency": "USD"
+      },
+      "skills": [
+        "Scrum",
+        "Agile",
+        "Jira"
+      ],
+      "applications_count": 7,
+      "visibility": true,
+      "active": true,
+      "deadline": "2025-12-15",
+      "created_at": "2025-09-18",
+      "updated_at": "2025-09-22"
+    },
+    {
+      "id": "8",
+      "title": "Data Scientist",
+      "company": "AI Labs",
+      "company_logo": "https://cdn-icons-png.flaticon.com/512/2910/2910768.png",
+      "description": "Analyze large datasets",
+      "requirements": [
+        "Python",
+        "Machine Learning",
+        "SQL"
+      ],
+      "benefits": [
+        "Research budget",
+        "Conference tickets"
+      ],
+      "location": "TP.HCM",
+      "type": "Full-time",
+      "level": "Senior",
+      "salary": {
+        "min": 2500,
+        "max": 4000,
+        "currency": "USD"
+      },
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Pandas"
+      ],
+      "applications_count": 3,
+      "visibility": true,
+      "active": true,
+      "deadline": "2025-12-20",
+      "created_at": "2025-09-19",
+      "updated_at": "2025-09-22"
+    },
+    {
+      "id": "9",
+      "title": "System Administrator",
+      "company": "InfraTech",
+      "company_logo": "https://cdn-icons-png.flaticon.com/512/732/732200.png",
+      "description": "Maintain IT systems",
+      "requirements": [
+        "Linux",
+        "Networking"
+      ],
+      "benefits": [
+        "Insurance",
+        "Overtime pay"
+      ],
+      "location": "Hà Nội",
+      "type": "Full-time",
+      "level": "Mid",
+      "salary": {
+        "min": 1200,
+        "max": 1600,
+        "currency": "USD"
+      },
+      "skills": [
+        "Linux",
+        "Networking",
+        "Security"
+      ],
+      "applications_count": 9,
+      "visibility": true,
+      "active": true,
+      "deadline": "2025-12-22",
+      "created_at": "2025-09-20",
+      "updated_at": "2025-09-23"
+    },
+    {
+      "id": "10",
+      "title": "Content Writer",
+      "company": "MediaHouse",
+      "company_logo": "https://cdn-icons-png.flaticon.com/512/5968/5968825.png",
+      "description": "Write tech content",
+      "requirements": [
+        "SEO",
+        "English proficiency"
+      ],
+      "benefits": [
+        "Remote work",
+        "Flexible hours"
+      ],
+      "location": "Remote",
+      "type": "Freelance",
+      "level": "Junior",
+      "salary": {
+        "min": 500,
+        "max": 800,
+        "currency": "USD"
+      },
+      "skills": [
+        "SEO",
+        "Copywriting",
+        "Content Marketing"
+      ],
+      "applications_count": 2,
+      "visibility": true,
+      "active": true,
+      "deadline": "2025-12-25",
+      "created_at": "2025-09-21",
+      "updated_at": "2025-09-23"
+    },
+    {
+      "id": "11",
+      "title": "Intern Developer",
+      "company": "StartupX",
+      "company_logo": "https://cdn-icons-png.flaticon.com/512/5969/5969059.png",
+      "description": "Assist in development",
+      "requirements": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "benefits": [
+        "Mentorship",
+        "Lunch support"
+      ],
+      "location": "Hà Nội",
+      "type": "Internship",
+      "level": "Intern",
+      "salary": {
+        "min": 200,
+        "max": 400,
+        "currency": "USD"
+      },
+      "skills": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "applications_count": 4,
+      "visibility": true,
+      "active": true,
+      "deadline": "2025-12-28",
+      "created_at": "2025-09-22",
+      "updated_at": "2025-09-23"
+    },
+    {
+      "id": "12",
+      "title": "Security Engineer",
+      "company": "SecureTech",
+      "company_logo": "https://cdn-icons-png.flaticon.com/512/3291/3291695.png",
+      "description": "Ensure product security",
+      "requirements": [
+        "Penetration Testing",
+        "OWASP"
+      ],
+      "benefits": [
+        "Certification support",
+        "Health insurance"
+      ],
+      "location": "TP.HCM",
+      "type": "Full-time",
+      "level": "Mid",
+      "salary": {
+        "min": 1800,
+        "max": 2500,
+        "currency": "USD"
+      },
+      "skills": [
+        "Security",
+        "OWASP",
+        "PenTest"
+      ],
+      "applications_count": 11,
+      "visibility": true,
+      "active": true,
+      "deadline": "2025-12-29",
+      "created_at": "2025-09-23",
+      "updated_at": "2025-09-24"
+    },
+    {
+      "id": "13",
+      "title": "AI Researcher",
+      "company": "DeepMind VN",
+      "company_logo": "https://cdn-icons-png.flaticon.com/512/5968/5968517.png",
+      "description": "Research AI algorithms",
+      "requirements": [
+        "Deep Learning",
+        "Mathematics"
+      ],
+      "benefits": [
+        "Research grants",
+        "Travel support"
+      ],
+      "location": "Remote",
+      "type": "Full-time",
+      "level": "Senior",
+      "salary": {
+        "min": 3000,
+        "max": 5000,
+        "currency": "USD"
+      },
+      "skills": [
+        "Deep Learning",
+        "Pytorch",
+        "NLP"
+      ],
+      "applications_count": 1,
+      "visibility": true,
+      "active": true,
+      "deadline": "2025-12-30",
+      "created_at": "2025-09-23",
+      "updated_at": "2025-09-24"
+    }
+  ]
+}

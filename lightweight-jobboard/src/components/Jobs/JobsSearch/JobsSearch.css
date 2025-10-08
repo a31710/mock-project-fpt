@@ -1,0 +1,32 @@
+@import "../../../styles/variables.css";
+.jobs-search-container {
+  flex: 2;
+  display: flex;
+  align-items: center;
+  margin: 0; 
+  padding: 0 20px;
+}
+
+.jobs-search-input {
+  width: 100%;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--font-base);
+  color: var(--color-text);
+  background-color: var(--color-white);
+  box-shadow: var(--shadow-sm);
+  outline: none;
+  transition: all 0.25s ease;
+  margin-top: 27px;
+}
+
+.jobs-search-input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.jobs-search-input::placeholder {
+  color: var(--color-muted);
+  font-size: var(--font-base);
+}
